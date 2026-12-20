@@ -29,7 +29,8 @@ obj_goldfish.type()
 obj_hammerhead.type()
 ```
 ## OUTPUT
-![Uploading image.png…]()
+<img width="381" height="158" alt="image" src="https://github.com/user-attachments/assets/7718cffd-1cb6-4c0b-9c3a-35e12c077c08" />
+
 
 ## RESULT
 Successfully solved
